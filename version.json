@@ -1,6 +1,6 @@
 {
   "version": "4.19.0",
-  "download_url": "https://github.com/roflan32212/PhotoLightener-Updates/releases/download/v4.19.0/PhotoLightener_Update_V4.19.0.zip",
+  "download_url": "https://github.com/roflan32212/PhotoLightener-Updates/releases/download/V4.19.0/PhotoLightener_Update_v4.19.0.zip",
   "sha256": "2256082df32d69e93d510b25e116a637e31d18d5aca3ce2c5442e7d6e94ebe93",
   "notes": "Версия 4.19.0: исправлено сохранение исходного регистра расширений JPEG (.JPG, .jpg, .JPEG, .jpeg)."
 }
